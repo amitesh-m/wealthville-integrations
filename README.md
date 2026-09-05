@@ -1,6 +1,6 @@
 # Wealthville Integrations
 
-[![smithery badge](https://smithery.ai/badge/amitesh-m/wealthville)](https://smithery.ai/servers/amitesh-m/wealthville)
+[![LightNow MCP capabilities](https://lightnow.ai/badge/io.github.amitesh-m/wealthville)](https://lightnow.ai/servers/io.github.amitesh-m/wealthville)
 [![npm](https://img.shields.io/npm/v/%40wealthville%2Fmcp-server?label=%40wealthville%2Fmcp-server)](https://www.npmjs.com/package/@wealthville/mcp-server)
 [![MCP Registry](https://img.shields.io/badge/MCP%20Registry-io.github.amitesh--m%2Fwealthville-1f6feb)](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.amitesh-m/wealthville)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
