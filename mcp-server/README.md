@@ -1,4 +1,6 @@
 # Wealthville MCP Server
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-amitesh-m-wealthville-integrations-0cad9cd8/badge.svg)](https://www.tensorblock.co/mcp/servers/github-amitesh-m-wealthville-integrations-0cad9cd8)
+
 
 Gives AI assistants (Claude, Cursor, or anything that speaks [MCP](https://modelcontextprotocol.io)) live access to **Wealthville pool scores** — Enter/Hold/Exit verdicts and the composite Wealthville Score (0–100) for Solana + EVM liquidity pools, plus the public, miss-inclusive [track record](https://www.wealthville.net/track-record).
 
